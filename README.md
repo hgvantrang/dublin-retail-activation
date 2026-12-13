@@ -1,0 +1,1 @@
+﻿Dublin Retail Activation Decision Support. The public site contains a planning rehearsal and aggregated historical evidence. Resource values in rehearsal mode are fictional. Data: Dublin City Council and NTA. Forecast: Met Éireann.

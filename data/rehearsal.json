@@ -1,0 +1,140 @@
+{
+  "clock": {
+    "quarter": 4,
+    "weekday": 0,
+    "nextHour": 12
+  },
+  "locations": [
+    {
+      "location_id": "dcc_03",
+      "location_name": "Mary Street",
+      "counter_id": "3",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "100",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_04",
+      "location_name": "Capel Street",
+      "counter_id": "4",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "125",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_05",
+      "location_name": "Aston Quay",
+      "counter_id": "5",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "150",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_06",
+      "location_name": "Grafton Street @ CompuB",
+      "counter_id": "6",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "140",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_10",
+      "location_name": "Talbot Street South",
+      "counter_id": "10",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "95",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_11",
+      "location_name": "O'Connell St, Parnell St @ AIB",
+      "counter_id": "11",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "110",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_13",
+      "location_name": "College Green, Bank Of Ireland",
+      "counter_id": "13",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "135",
+      "notes": "",
+      "override_rain_mm": "",
+      "override_team_capacity": ""
+    },
+    {
+      "location_id": "dcc_24",
+      "location_name": "Baggot st upper/Mespil rd/Bank",
+      "counter_id": "24",
+      "operating_status": "open",
+      "activation_start_local": "12:00",
+      "activation_end_local": "16:00",
+      "teams_required": "1",
+      "local_team_capacity": "1",
+      "activation_cost_eur": "180",
+      "notes": "",
+      "override_rain_mm": "0",
+      "override_team_capacity": "0"
+    }
+  ],
+  "settings": [
+    {
+      "total_teams": "3",
+      "total_budget_eur": "450",
+      "decision_window_start": "12:00",
+      "decision_window_end": "16:00",
+      "override_total_teams": "2"
+    }
+  ],
+  "errors": {},
+  "forecast": {
+    "hours": {
+      "12": 0.3,
+      "13": 0.2,
+      "14": 0.0,
+      "15": 0.4
+    }
+  },
+  "synthetic": true
+}
